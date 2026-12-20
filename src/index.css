@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme { --color-brand: #9e0368; --color-ink: #1f1f1f; --color-mist: #f8f3f6; }
+@layer base { body { @apply bg-mist text-ink; } }
+@layer components {
+  .input { @apply w-full rounded-lg border border-neutral-300 bg-white px-3 py-2 focus:outline-2 focus:outline-brand; }
+  .btn { @apply rounded-lg bg-brand px-4 py-2 font-semibold text-white hover:opacity-90 disabled:opacity-50; }
+  .link { @apply font-semibold text-brand underline-offset-2 hover:underline; }
+  .card { @apply rounded-xl border border-brand/15 bg-white p-4; }
+}
